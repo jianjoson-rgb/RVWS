@@ -1,1 +1,130 @@
-**
+BUYER RUBRIC
+
+Buyer Support Quality Audit Rubric (OMG V2)
+Shopify Support • Buyer Support Quality Audit Rubric (OMG V2) — Holistic 3-Signal Quality Framework consolidating 6 Core Attributes into an actionable 100% weighted evaluation model (95.0% Target) (Shopify Support • Buyer Support Quality Audit Rubric (OMG V2)/Holistic 3-Signal Quality Framework consolidating 6 Core Attributes into an actionable 100% weighted evaluation model (95.0% Target)).
+Framework Architecture & Rating Multipliers
+3-Signal Framework Weighting Summary:
+Signal 01: Ownership (60.0% • 3 Attributes)
+Signal 02: Reducing Buyer Effort (30.0% • 2 Attributes)
+Signal 03: Genuine Empathy, Trust & Compliance (10.0% • 1 Attribute)
+Total Framework Weight: 100% (6 Attributes)
+Rating Tier Score Multipliers:
+Weak: 0%
+Adequate: 60%
+Strong: 100%
+Quality Signals & Core Attribute Dimensions
+Signal 01: Ownership (60.0% • 3 Attributes)
+Attribute Dimension — 1.1 Solution Effectiveness & Root Cause Resolution (Weight: 25.0%)
+Attribute Definition: Accurately diagnosing the buyer's core issue and providing the correct technical or policy resolution within Buyer Support scope (Shop app, Shop Pay, Shop Cash, and order tracking) without unauthorized merchant backend lookups.
+What is the Goal? Solve the primary issue accurately on first contact using valid Buyer Support scope and complete escalation procedures when backend access is required.
+Scoring Criteria:
+Weak (0%): Provides inaccurate policy or technical guidance, exceeds Buyer Support scope (e.g., unauthorized backend lookups), or submits incomplete escalations.
+
+Example: Gives incorrect Shop Cash expiration rules, promises to cancel an order inside a merchant's Shopify admin, or sends an incomplete Shop Pay escalation macro missing the transaction ID.
+Adequate (60%): Resolves the primary buyer issue accurately within Buyer Support scope, though misses a secondary detail or helpful follow-up step before closing.
+
+Example: Correctly explains how to track a Shop App order or submit a Shop Pay dispute, though misses a secondary detail (e.g., how to update a saved shipping address) before closing.
+Strong (100%): Accurately diagnoses the root cause, resolves all primary and secondary aspects within Buyer Support scope, and completes any required escalations with full details.
+
+Example: Accurately diagnoses a missing Shop Pay installment refund, confirms platform scope without unauthorized backend lookups, and submits a complete escalation macro with all required IDs.
+Attribute Dimension — 1.2 Resourcefulness & Knowledge Browser Utilization (Weight: 10.0%)
+Attribute Definition: Selecting the exact, up-to-date Snippy, Knowledge Browser (KB) internal docs, Shop Help Center articles, and reporting forms (e.g., Report a Merchant) applicable to the ticket, while ensuring all available tools are fully utilized to provide accurate support.
+What is the Goal? Equip buyers with accurate, verified self-service links and forms while eliminating outdated, broken, internal-only, or unverified AI-generated references.
+Scoring Criteria:
+Weak (0%): Uses outdated or unverified templates, shares internal-only Knowledge Browser links, or omits required public Help Center articles or reporting forms.
+
+Example: Applies an outdated Snippy TE for Shop Cash, pastes an internal Knowledge Browser URL instead of the public Shop Help Center link, or omits the 'Report a Merchant' form on a scam report.
+Adequate (60%): Selects the correct verified template and public Help Center resource, though includes an extra or partially irrelevant link.
+
+Example: Selects the right Shop Pay verification TE and public Help Center article, though leaves in an extra Help Center link that does not apply to the buyer's device.
+Strong (100%): Selects the exact, up-to-date KB-verified template and embeds only the relevant live public Help Center links and reporting forms.
+
+Example: Selects the exact KB-verified Snippy TE for an unrecognized Shop Pay charge, embeds the live Help Center link, and includes the direct 'Report a Merchant' form.
+Attribute Dimension — 1.3 Next Issue Avoidance & Escalation Transparency (Weight: 25.0%)
+Attribute Definition: Preventing likely follow-ups by proactively addressing next questions and providing multiple possible actions, clarifying Shop's platform role vs. independent merchants, enforcing the 30-day merchant wait window before bank/Affirm disputes, and setting clear escalation timelines.
+What is the Goal? Prevent repeat contacts by setting realistic expectations on merchant responsibility, dispute eligibility timelines, and what happens next after escalation.
+Scoring Criteria:
+Weak (0%): Fails to clarify Shop's platform role, gives premature dispute advice without checking eligibility windows, or omits clear escalation timelines.
+
+Example: Tells a buyer to file a bank chargeback 3 days after ordering without checking the 30-day merchant wait window, or says 'someone will reach out' with no escalation timeline.
+Adequate (60%): Clarifies merchant responsibility and key dispute timelines, but leaves minor gaps in proactive next-step guidance.
+
+Example: Notes that the merchant handles shipping and mentions the 30-day dispute window, but does not explain what proof the buyer should keep if the merchant stays unresponsive.
+Strong (100%): Proactively addresses likely follow-on questions, clearly distinguishes Shop from independent merchants, enforces dispute wait windows, and sets exact escalation timelines.
+
+Example: Clarifies that the independent merchant fulfills the order, explains the 30-day wait window before an Affirm/bank dispute, and gives an exact 3–5 business day escalation timeline.
+Signal 02: Reducing Buyer Effort (30.0% • 2 Attributes)
+Attribute Dimension — 2.1 Responsiveness & No-Repeat Troubleshooting (Weight: 20.0%)
+Attribute Definition: Reviewing the entire ticket thread, attachments, and prior buyer actions before replying to avoid redundant questions or repeat troubleshooting, while meeting the 48-hour SLA.
+What is the Goal? Respect buyer time by absorbing pre-existing context, asking only net-new clarifying questions, and resolving efficiently within the 48-hour SLA.
+Scoring Criteria:
+Weak (0%): Misses the 48-hour SLA, overlooks details already provided in the ticket thread or attachments, or asks redundant troubleshooting questions.
+
+Example: Replies after 56 hours (missing the 48-hour SLA), or asks the buyer for their order number and whether they emailed the merchant when both were already provided in the first message.
+Adequate (60%): Meets the 48-hour SLA and uses most prior ticket context, though asks a minor redundant question about information already available.
+
+Example: Responds within 36 hours and uses the order details provided, but asks one redundant clarifying question about the payment method already visible in the ticket.
+Strong (100%): Responds well within the 48-hour SLA, synthesizes all prior context and attachments, avoids repeat troubleshooting, and asks only net-new clarifying questions.
+
+Example: Replies within 24 hours, references the buyer's prior merchant email attempts and screenshots, avoids repeat troubleshooting, and asks only for the missing last 4 digits of the card.
+Attribute Dimension — 2.2 Tailored Communication & Humanized Snippys (Weight: 10.0%)
+Attribute Definition: Rewriting and personalizing Snippy into clear, concise, human-sounding prose with scannable formatting, clean hyperlinks, no parroting, and accurate translation into the buyer's language.
+What is the Goal? Lower buyer cognitive load through natural, well-structured, jargon-free writing that reads like a human conversation in the buyer's native language.
+Scoring Criteria:
+Weak (0%): Sends unedited templates with placeholders, dense unformatted walls of text, verbatim parroting, or replies in the wrong language.
+
+Example: Pastes a raw Snippy TE with unedited '[Merchant Name]' placeholders, sends a dense 15-line paragraph, repeats the buyer's exact wording verbatim, or replies in English to a Spanish ticket.
+Adequate (60%): Formats the response clearly in the buyer's language, though retains minor stiff or templated phrasing.
+
+Example: Uses mostly clear bullet points and correct Spanish translation, but retains a slightly stiff template transition ('Please be advised regarding your inquiry').
+Strong (100%): Personalizes templates into natural, concise, scannable prose with clean hyperlinks, no parroting, and fluent translation in the buyer's language.
+
+Example: Rewrites the Snippy TE into warm, scannable bullet points with clean hyperlinks, paraphrases the Shop Pay login issue naturally, and responds in fluent, accurate French.
+Signal 03: Genuine Empathy (10.0% • 1 Attribute)
+Attribute Dimension — 3.1 Genuine Empathy & Tone Alignment (Weight: 10.0%)
+Attribute Definition: Validating the buyer's emotional state and urgency (e.g., unrecognized charges, locked accounts, scam reports) with sincere, situational warmth and removing promotional language on sensitive tickets.
+What is the Goal? Build buyer trust by matching emotional tone to the severity of the issue, de-escalating frustration authentically, and avoiding tone-deaf marketing pitches.
+Scoring Criteria:
+Weak (0%): Fails to acknowledge the buyer's emotional state or urgency, or includes tone-deaf promotional language on sensitive tickets.
+
+Example: Jumps straight into troubleshooting a $400 fraud report with zero acknowledgment, or leaves a cheerful Shop App promo ('making shopping more enjoyable!') on a legal-threat ticket.
+Adequate (60%): Includes a polite acknowledgment of the issue, though the tone feels somewhat generic for the severity of the situation.
+
+Example: Includes a polite opener ('Sorry for the inconvenience with your order'), though the phrasing feels generic for a buyer anxious about an unauthorized charge.
+Strong (100%): Validates the buyer's emotional state with sincere, situational warmth matched to issue severity, prioritizes urgent steps, and removes all promotional language.
+
+Example: Acknowledges the stress of an unexpected $400 Shop Pay charge with sincere, calm reassurance, prioritizes security steps immediately, and removes all promotional sign-off text.
+Quality Governance & Scoring Benchmarks (100% Weighted Evaluation Model • 6 Core Attributes)
+Total Framework Weight: 100.0%
+Total Weighting Validation: 100.0% (6 Core Attributes)
+Target Passing Score: ≥ 95.0%
+Exemplary / Strong: 100.0%
+Trust & Compliance
+Trust & Compliance Item — About Tag
+Compliance Definition & Standard: Agent used the correct About Tag when tagging the interaction.
+Deduction Points: 5
+Tag (Pass/Fail): No
+Points Deducted: -5
+Scoring Rule: Yes = 0 pts | No = -5 pts deducted from Total Score
+Trust & Compliance Item — Escalation
+Compliance Definition & Standard: Escalation was done correctly with correct macros, detailed notes, and correct escalation pathways.
+Deduction Points: 15
+Tag (Pass/Fail): No
+Points Deducted: -15
+Scoring Rule: Yes = 0 pts | No = -15 pts deducted from Total Score
+Trust & Compliance Item — Notes
+Compliance Definition & Standard: If Slack was used for guidance, the link to the actual thread was included in the internal notes.
+Deduction Points: 5
+Tag (Pass/Fail): No
+Points Deducted: -5
+Scoring Rule: Yes = 0 pts | No = -5 pts deducted from Total Score
+Total Compliance Points at Risk / Deducted
+Deduction Points: 25
+Tag (Pass/Fail): Deduction Applied
+Points Deducted: -25
+Scoring Rule: Maximum possible deduction: -25 pts
+Final Total Score (Base 100 pts minus Compliance Deductions)
+Base Score / Deduction Points Column Value: 100
+Status / Tag (Pass/Fail): Needs Coaching (< 95)
+Example Calculated Score (Points Deducted Column Value): 75
+Scoring Rule: Floored at 0 pts using MAX(0, ...)
