@@ -1,369 +1,950 @@
-DOCS FILE
+1. AFTR Overview
+The AFTR Trough Is the North American Graveyard Shift (22:00–04:59 EST): TaskUs’s drop to 79.76% AFTR (bottoming out at 77.47% at 01:00 EST / 1:00 AM EST) and its 15.01% escalation spike (peaking at 16.63% at 01:00 EST) happen overnight in EST—when North American Tier-2/specialist teams are offline and international/APAC/early-EMEA ticket traffic dominates.
+TELUS Works Purely Core Daytime (07:00–18:59 EST): 99.99% of TELUS’s volume (7,623 of 7,624 tickets) occurs between 7:00 AM and 6:59 PM EST, completely avoiding the 22:00–04:59 EST overnight trough.
+Peak Performance Hits Mid-Afternoon EST: TaskUs reaches its highest AFTR at 15:00 EST (3:00 PM EST — 84.22% AFTR, 6,960 tickets), while Shopify peaks one hour later at 16:00 EST (4:00 PM EST — 86.48% AFTR).
+2. Daypart Performance in EST (UTC − 5)
+EST Daypart Window (UTC Equivalent)
+TaskUs Vol (Share)
+TaskUs AFTR / Esc %
+Shopify Vol (Share)
+Shopify AFTR / Esc %
+TELUS Vol (Share)
+TELUS AFTR / Esc %
+05:00–06:59 EST — Early Morning Ramp (10:00–11:59 UTC)
+10,474 (8.38%)
+83.17% / 11.50%
+4,677 (9.75%)
+84.43% / 12.10%
+0 (0.00%)
+—
+07:00–18:59 EST — Core Daytime (12:00–23:59 UTC)
+67,310 (53.88%)
+83.46% / 11.93%
+26,973 (56.25%)
+84.72% / 12.11%
+7,623 (99.99%)
+85.07% / 10.57%
+19:00–21:59 EST — Evening (00:00–02:59 UTC)
+15,547 (12.44%)
+83.07% / 13.44%
+3,796 (7.92%)
+85.11% / 12.07%
+1 (0.01%)
+100.00% / 0.00%
+22:00–04:59 EST — Overnight Graveyard (03:00–09:59 UTC)
+31,601 (25.29%)
+79.76% / 15.01%
+12,502 (26.07%)
+80.75% / 11.43%
+0 (0.00%)
+—
+Full Day Total
+124,932 (100%)
+82.45% / 12.86%
+47,948 (100%)
+83.69% / 11.93%
+7,624 (100%)
+85.07% / 10.57%
 
-1. Vendor Performance Overview
-Across all 262,844 tickets handled in AFTR_VENDOR.csv, TaskUs carries the majority of volume (69.2%), followed by Shopify (26.6%) and TELUS (4.2%).
-Vendor
-Tickets Handled
-Share of Volume
-AFTR %
-Overall Smiley %
-Overall AHT (min)
-Escalation Rate %
-Merchant Sentiment %
-TaskUs
-181,924
-69.2%
-82.55%
-78.53%
-33.28
-12.41%
-68.88%
-Shopify
-69,927
-26.6%
-83.88%
-76.71%
-31.46
-14.08%
-66.06%
-TELUS
-10,993
-4.2%
-85.35%
-77.66%
-31.96
-10.08%
-69.48%
-Total
-262,844
-100.0%
-83.01%
-78.05%
-32.76
-12.76%
-68.18%
-
-TELUS leads in first-touch resolution (85.35% AFTR), lowest escalation rate (10.08%), and highest merchant sentiment (69.48%), though on a much smaller ticket base.
-TaskUs achieves the highest Overall Smiley (78.53%) and is the only vendor with a populated Overall Quality score (93.16%), but has the longest AHT (33.28 min) and lowest AFTR (82.55%).
-Shopify has the fastest handle time (31.46 min) but the highest escalation rate (14.08%) and lowest Smiley (76.71%) and sentiment (66.06%).
-2. Agent Tenure Cohort Trends
-Across the 40 active Vendor × Tenure cohorts, performance varies noticeably by experience level:
-Metric
-Mean
-Median
-Min
-Max
-Std Dev
-Tickets Handled
-6,571
-3,733
-82
-24,983
-6,666
-Overall AHT (min)
-31.17
-32.24
-19.81
-38.24
-4.52
-Overall Smiley (%)
+3. Full 24-Hour EST Interval Table (All Vendors)
+EST Interval
+UTC Interval
+TaskUs Tickets
+TaskUs AFTR %
+TaskUs Esc %
+Shopify Tickets
+Shopify AFTR %
+Shopify Esc %
+TELUS Tickets
+TELUS AFTR %
+TELUS Esc %
+00:00 EST
+05:00
+3,687
+79.71%
+14.89%
+1,721
+78.31%
+12.55%
+—
+—
+—
+01:00 EST
+06:00
+4,149
 77.47%
-77.95%
-68.42%
-85.03%
-3.19%
-AFTR (%)
-83.83%
-83.60%
-80.58%
-88.37%
-1.77%
-Escalation Rate (%)
-12.02%
-11.41%
-5.33%
-26.06%
-3.63%
+16.63%
+1,799
+79.83%
+11.51%
+—
+—
+—
+02:00 EST
+07:00
+4,470
+78.75%
+14.81%
+1,673
+79.53%
+12.49%
+—
+—
+—
+03:00 EST
+08:00
+4,287
+79.75%
+13.81%
+2,036
+81.61%
+10.12%
+—
+—
+—
+04:00 EST
+09:00
+5,082
+80.86%
+14.13%
+2,381
+81.00%
+10.21%
+—
+—
+—
+05:00 EST
+10:00
+5,249
+82.72%
+11.13%
+2,481
+83.31%
+11.53%
+—
+—
+—
+06:00 EST
+11:00
+5,225
+83.63%
+11.89%
+2,196
+85.69%
+12.75%
+—
+—
+—
+07:00 EST
+12:00
+4,593
+83.07%
+11.95%
+2,229
+83.87%
+12.52%
+210
+84.80%
+7.14%
+08:00 EST
+13:00
+3,650
+82.88%
+13.01%
+3,211
+84.13%
+11.74%
+430
+81.69%
+11.63%
+09:00 EST
+14:00
+4,078
+83.53%
+11.43%
+2,976
+84.68%
+12.06%
+678
+84.23%
+9.29%
+10:00 EST
+15:00
+4,966
+82.80%
+10.99%
+2,782
+84.69%
+11.18%
+995
+84.66%
+9.45%
+11:00 EST
+16:00
+6,010
+83.34%
+11.18%
+2,709
+84.59%
+12.40%
+945
+85.48%
+10.69%
+12:00 EST
+17:00
+6,730
+83.86%
+12.21%
+2,494
+85.33%
+12.35%
+961
+84.84%
+11.76%
+13:00 EST
+18:00
+5,870
+82.98%
+11.55%
+2,797
+84.73%
+12.19%
+956
+85.34%
+10.15%
+14:00 EST
+19:00
+6,111
+83.38%
+11.86%
+2,434
+85.73%
+12.98%
+928
+85.49%
+12.18%
+15:00 EST
+20:00
+6,960
+84.22%
+12.04%
+1,444
+85.79%
+11.57%
+667
+86.20%
+9.90%
+16:00 EST
+21:00
+6,677
+83.86%
+11.98%
+1,222
+86.48%
+12.77%
+594
+85.42%
+11.28%
+17:00 EST
+22:00
+6,317
+83.71%
+12.27%
+1,346
+83.78%
+11.44%
+231
+87.50%
+8.66%
+18:00 EST
+23:00
+5,348
+83.24%
+12.77%
+1,329
+83.20%
+12.19%
+28
+89.29%
+25.00%
+19:00 EST
+00:00
+4,534
+83.16%
+13.87%
+1,233
+85.70%
+11.19%
+—
+—
+—
+20:00 EST
+01:00
+5,265
+82.83%
+12.08%
+1,341
+84.74%
+11.19%
+1
+100.00%
+—
+21:00 EST
+02:00
+5,748
+83.21%
+14.35%
+1,222
+84.90%
+13.91%
+—
+—
+—
+22:00 EST
+03:00
+5,486
+80.13%
+15.66%
+1,457
+81.81%
+12.08%
+—
+—
+—
+23:00 EST
+04:00
+4,440
+81.20%
+15.14%
+1,435
+83.51%
+11.99%
+—
+—
+—
 
-Early-tenure dip: Both Shopify (1–3 months: ~80.6% AFTR) and TaskUs (0–3 months: ~81.9–82.5% AFTR) show lower resolution rates during ramp-up before stabilizing.
-Senior-agent escalation spike: For both Shopify and TaskUs, escalation rates climb sharply with tenure—peaking at 26.06% (Shopify 24–36m) and 21.28% (Shopify 48m+)—likely reflecting more complex or specialized queues routed to tenured agents.
-TELUS tenure profile: TELUS has no active cohorts beyond 36 months, and its 5–9 month cohorts have very low ticket counts (82–291 tickets), which explains the sharper swings in its AFTR and escalation lines.
-3. Top Level_One Ticket Categories
-Aggregating leaf-level rows across all vendors and tenures reveals where volume, low AFTR, and escalations are concentrated:
-Level_One Category
-Tickets
-Share of Total
-Weighted AFTR %
-Escalation Rate %
-(Blank / Uncategorized)
-90,891
-34.58%
-84.18%
-12.54%
-Finances
-40,308
-15.34%
-83.82%
-11.23%
-Shopify Payments
-37,915
-14.42%
-73.82%
-23.26%
-Online Store Setup
-23,207
-8.83%
-83.60%
-8.73%
-Personal Account Settings
-13,007
-4.95%
-85.30%
-12.26%
-Shopify Partner Program
-6,445
-2.45%
-87.66%
-15.08%
-Fulfillment and Delivery
-5,924
-2.25%
-87.39%
-6.75%
-Shop
-5,494
-2.09%
-75.06%
-6.63%
-Checkout
-5,026
-1.91%
-89.47%
-6.01%
-Shopify Shipping
-4,630
-1.76%
-84.25%
-24.75%
-
-Primary AFTR drag: Shopify Payments accounts for 14.42% of all volume but posts the lowest AFTR (73.82%) and second-highest escalation rate (23.26%).
-High-escalation niche: Shopify Shipping has the highest escalation rate (24.75%) despite solid AFTR (84.25%).
-Data hygiene gap: Over a third of all tickets (34.58%, or 90,891 tickets) have a blank Level_One category, which limits root-cause visibility.
-Would you like to drill into Shopify Payments performance by vendor and tenure, or break down Avoidable vs. Quality Issue Escalations next?
+(Note: Because this is a pure 5-hour shift across all 24 buckets, overall vendor summary statistics—mean, median, standard deviation—are identical, with only the min/max timestamps shifted by −5 hours: e.g., TaskUs’s AFTR minimum shifts from 06:00 UTC to 01:00 EST, and its AFTR maximum shifts from 20:00 UTC to 15:00 EST.)
+If TaskUs delivery sites are predominantly in PHST (UTC + 8), note that 22:00–04:59 EST corresponds directly to 11:00 AM – 5:59 PM PHST (Manila daytime shift)—would you like to map these windows to Manila (PHST) shift blocks as well to see which local delivery shift is driving the escalation spike?
 
 
-FROM GEMINI
-1. Vendor Performance Overview
-Across all 262,844 tickets handled in AFTR_VENDOR.csv, TaskUs carries the majority of volume (69.2%), followed by Shopify (26.6%) and TELUS (4.2%).
+
+
+
+
+Python
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+df = pd.read_csv('interval_aftr.csv')
+df['Vendor'] = df['Name/Vendor'].ffill()
+
+# Separate Totals and Hourly
+totals = df[df['Name/Time Interval'] == 'Total'].copy()
+hourly = df[df['Name/Time Interval'].notna() & (df['Name/Time Interval'] != 'Total')].copy()
+hourly['UTC_Hour'] = hourly['Name/Time Interval'].str.slice(0, 2).astype(int)
+hourly['EST_Hour'] = (hourly['UTC_Hour'] - 5) % 24
+hourly['PHST_Hour'] = (hourly['UTC_Hour'] + 8) % 24
+
+pct_cols = [
+    'Overall Smiley/Score', 'Abandon Rate/Score', 'Merchant Sentiment/Score',
+    'AFTR/Score', 'Avoidable Escalation %/Score', 'Quality Issue Escalation %/Score',
+    'Escalation Rate %/Score', 'TTR at 0/Score'
+]
+for c in pct_cols:
+    hourly[c + '_num'] = hourly[c].astype(str).str.rstrip('%').replace('nan', np.nan).astype(float)
+    totals[c + '_num'] = totals[c].astype(str).str.rstrip('%').replace('nan', np.nan).astype(float)
+
+hourly['AFTR_Num'] = (hourly['AFTR/Score_num'] / 100.0) * hourly['AFTR Denum/Score']
+hourly['Smiley_Num'] = (hourly['Overall Smiley/Score_num'] / 100.0) * hourly['Smiley Responses/Score']
+hourly['AHT_Min'] = hourly['Overall AHT/Score'] * hourly['AHT Volume/Score']
+hourly['Avoid_Num'] = (hourly['Avoidable Escalation %/Score_num'] / 100.0) * hourly['Escalation Metrics Denum/Score']
+hourly['Qual_Num'] = (hourly['Quality Issue Escalation %/Score_num'] / 100.0) * hourly['Escalation Metrics Denum/Score']
+
+# Inspect hourly volume sorted descending for each vendor to find exact peak intervals and contiguous peak blocks
+for v in ['TaskUs', 'Shopify', 'TELUS']:
+    sub = hourly[(hourly['Vendor'] == v) & (hourly['Tickets Handled (FT)/Score'].notna())].copy()
+    sub = sub.sort_values('EST_Hour')
+    mean_vol = sub['Tickets Handled (FT)/Score'].mean()
+    sub['Above_Mean'] = sub['Tickets Handled (FT)/Score'] >= mean_vol
+    print(f"\n================ {v} (Mean Vol/Active Hr: {mean_vol:.1f}) ================")
+    print("Sorted by EST_Hour:")
+    print(sub[['EST_Hour', 'UTC_Hour', 'PHST_Hour', 'Tickets Handled (FT)/Score', 'Above_Mean', 'AFTR/Score_num', 'Escalation Rate %/Score_num', 'Overall AHT/Score', 'Overall Smiley/Score_num', 'Abandon Rate/Score_num', 'TTR Avg/Score']].to_string(index=False))
+    
+    print(f"\nTop 6 Highest-Volume Hours for {v}:")
+    top6 = sub.sort_values('Tickets Handled (FT)/Score', ascending=False).head(6)
+    print(top6[['EST_Hour', 'UTC_Hour', 'Tickets Handled (FT)/Score', 'AFTR/Score_num', 'Escalation Rate %/Score_num', 'Overall AHT/Score']].to_string(index=False))
+
+
+
+Code output
+================ TaskUs (Mean Vol/Active Hr: 5205.5) ================
+Sorted by EST_Hour:
+ EST_Hour  UTC_Hour  PHST_Hour  Tickets Handled (FT)/Score  Above_Mean  AFTR/Score_num  Escalation Rate %/Score_num  Overall AHT/Score  Overall Smiley/Score_num  Abandon Rate/Score_num  TTR Avg/Score
+        0         5         13                      3687.0       False           79.71                        14.89              30.97                     78.72                    5.72          13.98
+        1         6         14                      4149.0       False           77.47                        16.63              32.09                     75.96                    5.22          13.63
+        2         7         15                      4470.0       False           78.75                        14.81              31.88                     75.50                    4.97          12.29
+        3         8         16                      4287.0       False           79.75                        13.81              31.95                     78.07                    4.77           9.93
+        4         9         17                      5082.0       False           80.86                        14.13              33.49                     77.17                    5.59          11.36
+        5        10         18                      5249.0        True           82.72                        11.13              33.24                     78.82                    4.88          10.78
+        6        11         19                      5225.0        True           83.63                        11.89              32.90                     79.30                    5.18          11.06
+        7        12         20                      4593.0       False           83.07                        11.95              32.03                     76.12                    6.00          11.36
+        8        13         21                      3650.0       False           82.88                        13.01              33.22                     76.66                    5.58          13.19
+        9        14         22                      4078.0       False           83.53                        11.43              34.14                     76.26                    4.73          12.29
+       10        15         23                      4966.0       False           82.80                        10.99              35.28                     77.33                    5.22          11.43
+       11        16          0                      6010.0        True           83.34                        11.18              34.78                     78.42                    5.03          11.12
+       12        17          1                      6730.0        True           83.86                        12.21              34.00                     78.06                    5.07          12.15
+       13        18          2                      5870.0        True           82.98                        11.55              35.53                     79.49                    4.92          12.26
+       14        19          3                      6111.0        True           83.38                        11.86              35.82                     77.91                    5.51          12.22
+       15        20          4                      6960.0        True           84.22                        12.04              35.42                     80.20                    6.85          11.25
+       16        21          5                      6677.0        True           83.86                        11.98              34.51                     79.34                    5.17          12.33
+       17        22          6                      6317.0        True           83.71                        12.27              33.54                     78.19                    6.72          12.53
+       18        23          7                      5348.0        True           83.24                        12.77              32.97                     81.01                    5.28          14.25
+       19         0          8                      4534.0       False           83.16                        13.87              33.27                     80.18                    5.47          13.76
+       20         1          9                      5265.0        True           82.83                        12.08              34.21                     79.98                    6.27          12.63
+       21         2         10                      5748.0        True           83.21                        14.35              33.17                     82.13                    5.61          13.94
+       22         3         11                      5486.0        True           80.13                        15.66              31.82                     79.14                    4.82          13.12
+       23         4         12                      4440.0       False           81.20                        15.14              31.68                     80.76                    5.45          15.49
+
+Top 6 Highest-Volume Hours for TaskUs:
+ EST_Hour  UTC_Hour  Tickets Handled (FT)/Score  AFTR/Score_num  Escalation Rate %/Score_num  Overall AHT/Score
+       15        20                      6960.0           84.22                        12.04              35.42
+       12        17                      6730.0           83.86                        12.21              34.00
+       16        21                      6677.0           83.86                        11.98              34.51
+       17        22                      6317.0           83.71                        12.27              33.54
+       14        19                      6111.0           83.38                        11.86              35.82
+       11        16                      6010.0           83.34                        11.18              34.78
+
+================ Shopify (Mean Vol/Active Hr: 1997.8) ================
+Sorted by EST_Hour:
+ EST_Hour  UTC_Hour  PHST_Hour  Tickets Handled (FT)/Score  Above_Mean  AFTR/Score_num  Escalation Rate %/Score_num  Overall AHT/Score  Overall Smiley/Score_num  Abandon Rate/Score_num  TTR Avg/Score
+        0         5         13                      1721.0       False           78.31                        12.55              31.52                     76.40                    4.12          12.26
+        1         6         14                      1799.0       False           79.83                        11.51              31.17                     77.81                    4.81          12.50
+        2         7         15                      1673.0       False           79.53                        12.49              31.65                     74.08                    4.69          12.91
+        3         8         16                      2036.0        True           81.61                        10.12              30.35                     76.83                    4.95          15.66
+        4         9         17                      2381.0        True           81.00                        10.21              30.41                     77.97                    5.96          17.10
+        5        10         18                      2481.0        True           83.31                        11.53              29.02                     76.44                    5.40          18.36
+        6        11         19                      2196.0        True           85.69                        12.75              30.60                     77.03                    7.01          24.36
+        7        12         20                      2229.0        True           83.87                        12.52              31.34                     74.11                    6.20          20.36
+        8        13         21                      3211.0        True           84.13                        11.74              31.55                     74.97                    5.06          16.90
+        9        14         22                      2976.0        True           84.68                        12.06              32.05                     76.69                    5.40          16.99
+       10        15         23                      2782.0        True           84.69                        11.18              32.04                     74.71                    5.07          17.71
+       11        16          0                      2709.0        True           84.59                        12.40              33.39                     77.71                    5.38          18.63
+       12        17          1                      2494.0        True           85.33                        12.35              32.04                     76.98                    4.48          17.64
+       13        18          2                      2797.0        True           84.73                        12.19              32.34                     76.10                    5.69          18.52
+       14        19          3                      2434.0        True           85.73                        12.98              31.56                     75.98                    5.19          20.66
+       15        20          4                      1444.0       False           85.79                        11.57              32.53                     78.84                    6.94          19.86
+       16        21          5                      1222.0       False           86.48                        12.77              32.54                     76.92                    5.53          26.25
+       17        22          6                      1346.0       False           83.78                        11.44              32.38                     74.72                    6.28          21.44
+       18        23          7                      1329.0       False           83.20                        12.19              31.63                     79.96                    5.71          20.89
+       19         0          8                      1233.0       False           85.70                        11.19              32.53                     78.19                    5.42          18.31
+       20         1          9                      1341.0       False           84.74                        11.19              33.16                     75.37                    6.38          17.98
+       21         2         10                      1222.0       False           84.90                        13.91              33.52                     81.40                    5.59          18.73
+       22         3         11                      1457.0       False           81.81                        12.08              31.83                     76.67                    4.46          17.20
+       23         4         12                      1435.0       False           83.51                        11.99              30.69                     78.50                    4.91          18.48
+
+Top 6 Highest-Volume Hours for Shopify:
+ EST_Hour  UTC_Hour  Tickets Handled (FT)/Score  AFTR/Score_num  Escalation Rate %/Score_num  Overall AHT/Score
+        8        13                      3211.0           84.13                        11.74              31.55
+        9        14                      2976.0           84.68                        12.06              32.05
+       13        18                      2797.0           84.73                        12.19              32.34
+       10        15                      2782.0           84.69                        11.18              32.04
+       11        16                      2709.0           84.59                        12.40              33.39
+       12        17                      2494.0           85.33                        12.35              32.04
+
+================ TELUS (Mean Vol/Active Hr: 586.5) ================
+Sorted by EST_Hour:
+ EST_Hour  UTC_Hour  PHST_Hour  Tickets Handled (FT)/Score  Above_Mean  AFTR/Score_num  Escalation Rate %/Score_num  Overall AHT/Score  Overall Smiley/Score_num  Abandon Rate/Score_num  TTR Avg/Score
+        7        12         20                       210.0       False           84.80                         7.14              34.24                     81.48                    4.73           2.38
+        8        13         21                       430.0       False           81.69                        11.63              31.09                     75.69                    4.76           9.28
+        9        14         22                       678.0        True           84.23                         9.29              34.13                     81.59                    4.21           9.66
+       10        15         23                       995.0        True           84.66                         9.45              31.99                     80.52                    5.06          11.31
+       11        16          0                       945.0        True           85.48                        10.69              32.15                     78.24                    4.64          21.96
+       12        17          1                       961.0        True           84.84                        11.76              32.54                     79.65                    4.99          17.57
+       13        18          2                       956.0        True           85.34                        10.15              31.98                     77.13                    5.23          11.76
+       14        19          3                       928.0        True           85.49                        12.18              31.48                     77.36                    5.72          17.07
+       15        20          4                       667.0        True           86.20                         9.90              31.51                     75.19                    4.85          17.09
+       16        21          5                       594.0        True           85.42                        11.28              30.17                     78.92                    3.97          20.67
+       17        22          6                       231.0       False           87.50                         8.66              18.50                     77.48                    5.08          33.22
+       18        23          7                        28.0       False           89.29                        25.00              17.16                     76.47                   18.18          61.03
+       20         1          9                         1.0       False          100.00                          NaN                NaN                     88.89                     NaN           0.94
+
+Top 6 Highest-Volume Hours for TELUS:
+ EST_Hour  UTC_Hour  Tickets Handled (FT)/Score  AFTR/Score_num  Escalation Rate %/Score_num  Overall AHT/Score
+       10        15                       995.0           84.66                         9.45              31.99
+       12        17                       961.0           84.84                        11.76              32.54
+       13        18                       956.0           85.34                        10.15              31.98
+       11        16                       945.0           85.48                        10.69              32.15
+       14        19                       928.0           85.49                        12.18              31.48
+        9        14                       678.0           84.23                         9.29              34.13
+
+
+
+
+
+
+Python
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+sns.set_theme(style="whitegrid", palette="muted")
+
+df = pd.read_csv('interval_aftr.csv')
+df['Vendor'] = df['Name/Vendor'].ffill()
+
+totals = df[df['Name/Time Interval'] == 'Total'].copy()
+hourly = df[df['Name/Time Interval'].notna() & (df['Name/Time Interval'] != 'Total')].copy()
+hourly['UTC_Hour'] = hourly['Name/Time Interval'].str.slice(0, 2).astype(int)
+hourly['EST_Hour'] = (hourly['UTC_Hour'] - 5) % 24
+
+pct_cols = [
+    'Overall Smiley/Score', 'Abandon Rate/Score', 'Merchant Sentiment/Score',
+    'AFTR/Score', 'Avoidable Escalation %/Score', 'Quality Issue Escalation %/Score',
+    'Escalation Rate %/Score', 'TTR at 0/Score'
+]
+for c in pct_cols:
+    hourly[c + '_num'] = hourly[c].astype(str).str.rstrip('%').replace('nan', np.nan).astype(float)
+
+hourly['AFTR_Num'] = (hourly['AFTR/Score_num'] / 100.0) * hourly['AFTR Denum/Score']
+hourly['Smiley_Num'] = (hourly['Overall Smiley/Score_num'] / 100.0) * hourly['Smiley Responses/Score']
+hourly['Sent_Num'] = (hourly['Merchant Sentiment/Score_num'] / 100.0) * hourly['Merchant Sentiment Responses/Score']
+hourly['AHT_Min'] = hourly['Overall AHT/Score'] * hourly['AHT Volume/Score']
+hourly['Avoid_Num'] = (hourly['Avoidable Escalation %/Score_num'] / 100.0) * hourly['Escalation Metrics Denum/Score']
+hourly['Qual_Num'] = (hourly['Quality Issue Escalation %/Score_num'] / 100.0) * hourly['Escalation Metrics Denum/Score']
+
+# Define each vendor's contiguous Primary Peak Block (EST) based on hours consistently >= mean / highest volume concentration:
+# TaskUs: 11:00–17:59 EST (16:00–22:59 UTC) -> 7 consecutive hours >= 5,870 tickets/hr (all >6k except 13:00 at 5,870; or 11:00-18:59 EST where all 8 hrs > mean 5,205.5!). Let's check both 11:00-17:59 EST (top 7 hrs >5.8k) and 11:00-18:59 EST (8 hrs > mean), plus secondary evening peak 20:00-22:59 EST!
+# Shopify: 08:00–14:59 EST (13:00–19:59 UTC) -> 7 consecutive hours >= 2,434 tickets/hr (or 03:00-14:59 EST all >= mean 1,997.8, with core peak 08:00-14:59 EST >2,400/hr).
+# TELUS: 09:00–16:59 EST (14:00–21:59 UTC) -> 8 consecutive hours >= mean (586.5), with core 5-hr plateau 10:00-14:59 EST (>925/hr).
+
+def summarize_subset(sub):
+    tix = sub['Tickets Handled (FT)/Score'].sum()
+    aftr = sub['AFTR_Num'].sum() / sub['AFTR Denum/Score'].sum() * 100
+    smiley = sub['Smiley_Num'].sum() / sub['Smiley Responses/Score'].sum() * 100
+    sent = sub['Sent_Num'].sum() / sub['Merchant Sentiment Responses/Score'].sum() * 100
+    aht = sub['AHT_Min'].sum() / sub['AHT Volume/Score'].sum()
+    esc = sub['Escalation Count/Score'].sum() / tix * 100
+    av_esc = sub['Avoid_Num'].sum() / sub['Escalation Metrics Denum/Score'].sum() * 100
+    qi_esc = sub['Qual_Num'].sum() / sub['Escalation Metrics Denum/Score'].sum() * 100
+    abn = sub['Abandon Rate/Score_num'].mean()
+    ttr = sub['TTR Avg/Score'].mean()
+    return pd.Series({
+        'Hours': len(sub),
+        'Tickets': int(tix),
+        'Avg_Tix_Hr': round(tix / len(sub), 1),
+        'AFTR_%': round(aftr, 2),
+        'Smiley_%': round(smiley, 2),
+        'Sentiment_%': round(sent, 2),
+        'AHT_min': round(aht, 2),
+        'Esc_%': round(esc, 2),
+        'Avoid_Esc_%': round(av_esc, 2),
+        'Qual_Esc_%': round(qi_esc, 2),
+        'Mean_Abandon_%': round(abn, 2),
+        'Mean_TTR_s': round(ttr, 2)
+    })
+
+peak_defs = {
+    'TaskUs': {
+        'Core Peak (11:00–18:59 EST / 16:00–23:59 UTC)': lambda h: 11 <= h <= 18,
+        'Secondary Evening Surge (20:00–22:59 EST / 01:00–03:59 UTC)': lambda h: 20 <= h <= 22,
+        'Off-Peak / Overnight (23:00–10:59 EST, excl 20-22)': lambda h: not ((11 <= h <= 18) or (20 <= h <= 22))
+    },
+    'Shopify': {
+        'Core Peak (08:00–14:59 EST / 13:00–19:59 UTC)': lambda h: 8 <= h <= 14,
+        'Early Ramp Above-Avg (03:00–07:59 EST / 08:00–12:59 UTC)': lambda h: 3 <= h <= 7,
+        'Off-Peak Afternoon/Night (15:00–02:59 EST / 20:00–07:59 UTC)': lambda h: (h >= 15) or (h <= 2)
+    },
+    'TELUS': {
+        'Core Peak (10:00–14:59 EST / 15:00–19:59 UTC)': lambda h: 10 <= h <= 14,
+        'Shoulder Above-Avg (09:00 & 15:00–16:59 EST)': lambda h: h in [9, 15, 16],
+        'Ramp / Wind-Down Off-Peak (07:00–08:59 & 17:00–20:59 EST)': lambda h: h in [7, 8, 17, 18, 20]
+    }
+}
+
+for v, windows in peak_defs.items():
+    v_sub = hourly[(hourly['Vendor'] == v) & (hourly['Tickets Handled (FT)/Score'].notna())].copy()
+    tot_v_tix = v_sub['Tickets Handled (FT)/Score'].sum()
+    print(f"\n==================== {v} ====================")
+    rows = []
+    # Overall
+    ov = summarize_subset(v_sub)
+    ov['Window'] = 'OVERALL (All Active Hours)'
+    ov['Vol_Share_%'] = 100.0
+    rows.append(ov)
+    for w_name, cond in windows.items():
+        w_sub = v_sub[v_sub['EST_Hour'].apply(cond)]
+        s = summarize_subset(w_sub)
+        s['Window'] = w_name
+        s['Vol_Share_%'] = round(s['Tickets'] / tot_v_tix * 100, 2)
+        rows.append(s)
+    res_df = pd.DataFrame(rows)[['Window', 'Hours', 'Tickets', 'Vol_Share_%', 'Avg_Tix_Hr', 'AFTR_%', 'Smiley_%', 'AHT_min', 'Esc_%', 'Avoid_Esc_%', 'Qual_Esc_%', 'Mean_Abandon_%', 'Mean_TTR_s']]
+    print(res_df.to_string(index=False))
+
+    # Also compute descriptive stats (count, mean, median, min, max, std) specifically for the Core Peak hours!
+    core_name = list(windows.keys())[0]
+    core_sub = v_sub[v_sub['EST_Hour'].apply(windows[core_name])]
+    print(f"\n--- {v} Core Peak Hourly Stats ({core_name}) ---")
+    st = core_sub[['Tickets Handled (FT)/Score', 'AFTR/Score_num', 'Escalation Rate %/Score_num', 'Overall AHT/Score', 'Overall Smiley/Score_num', 'Abandon Rate/Score_num', 'TTR Avg/Score']].agg(['count', 'mean', 'median', 'min', 'max', 'std']).round(2)
+    print(st.to_string())
+
+
+
+Code output
+==================== TaskUs ====================
+                                                     Window  Hours  Tickets  Vol_Share_%  Avg_Tix_Hr  AFTR_%  Smiley_%  AHT_min  Esc_%  Avoid_Esc_%  Qual_Esc_%  Mean_Abandon_%  Mean_TTR_s
+                                 OVERALL (All Active Hours)   24.0 124932.0       100.00      5205.5   82.45     78.64    33.62  12.86         7.30        6.14            5.42       12.43
+              Core Peak (11:00–18:59 EST / 16:00–23:59 UTC)    8.0  50023.0        40.04      6252.9   83.60     79.04    34.65  11.98         8.00        6.64            5.57       12.26
+Secondary Evening Surge (20:00–22:59 EST / 01:00–03:59 UTC)    3.0  16499.0        13.21      5499.7   82.06     80.45    33.12  14.06         6.95        5.09            5.57       13.23
+         Off-Peak / Overnight (23:00–10:59 EST, excl 20-22)   13.0  58410.0        46.75      4493.1   81.58     77.79    32.89  13.27         6.82        6.03            5.29       12.35
+
+--- TaskUs Core Peak Hourly Stats (Core Peak (11:00–18:59 EST / 16:00–23:59 UTC)) ---
+        Tickets Handled (FT)/Score  AFTR/Score_num  Escalation Rate %/Score_num  Overall AHT/Score  Overall Smiley/Score_num  Abandon Rate/Score_num  TTR Avg/Score
+count                         8.00            8.00                         8.00               8.00                      8.00                    8.00           8.00
+mean                       6252.88           83.57                        11.98              34.57                     79.08                    5.57          12.26
+median                     6214.00           83.54                        12.01              34.64                     78.88                    5.22          12.24
+min                        5348.00           82.98                        11.18              32.97                     77.91                    4.92          11.12
+max                        6960.00           84.22                        12.77              35.82                     81.01                    6.85          14.25
+std                         528.63            0.41                         0.48               1.01                      1.12                    0.77           0.95
+
+==================== Shopify ====================
+                                                      Window  Hours  Tickets  Vol_Share_%  Avg_Tix_Hr  AFTR_%  Smiley_%  AHT_min  Esc_%  Avoid_Esc_%  Qual_Esc_%  Mean_Abandon_%  Mean_TTR_s
+                                  OVERALL (All Active Hours)   24.0  47948.0       100.00      1997.8   83.69     76.67    31.66  11.93         5.63        4.42            5.44       18.32
+               Core Peak (08:00–14:59 EST / 13:00–19:59 UTC)    7.0  19403.0        40.47      2771.9   84.80     76.14    32.14  12.10         5.95        5.13            5.18       18.15
+    Early Ramp Above-Avg (03:00–07:59 EST / 08:00–12:59 UTC)    5.0  11323.0        23.62      2264.6   83.09     76.50    30.39  11.43         5.23        3.08            5.90       19.17
+Off-Peak Afternoon/Night (15:00–02:59 EST / 20:00–07:59 UTC)   12.0  17222.0        35.92      1435.2   82.82     77.36    32.02  12.06         5.53        4.51            5.40       18.07
+
+--- Shopify Core Peak Hourly Stats (Core Peak (08:00–14:59 EST / 13:00–19:59 UTC)) ---
+        Tickets Handled (FT)/Score  AFTR/Score_num  Escalation Rate %/Score_num  Overall AHT/Score  Overall Smiley/Score_num  Abandon Rate/Score_num  TTR Avg/Score
+count                         7.00            7.00                         7.00               7.00                      7.00                    7.00           7.00
+mean                       2771.86           84.84                        12.13              32.14                     76.16                    5.18          18.15
+median                     2782.00           84.69                        12.19              32.04                     76.10                    5.19          17.71
+min                        2434.00           84.13                        11.18              31.55                     74.71                    4.48          16.90
+max                        3211.00           85.73                        12.98              33.39                     77.71                    5.69          20.66
+std                         267.88            0.53                         0.56               0.62                      1.07                    0.38           1.29
+
+==================== TELUS ====================
+                                                   Window  Hours  Tickets  Vol_Share_%  Avg_Tix_Hr  AFTR_%  Smiley_%  AHT_min  Esc_%  Avoid_Esc_%  Qual_Esc_%  Mean_Abandon_%  Mean_TTR_s
+                               OVERALL (All Active Hours)   13.0   7624.0       100.00       586.5   85.07     78.43    32.13  10.57         9.79        6.53            5.95       18.00
+            Core Peak (10:00–14:59 EST / 15:00–19:59 UTC)    5.0   4785.0        62.76       957.0   85.15     78.56    32.05  10.83        11.58        5.09            5.13       15.93
+             Shoulder Above-Avg (09:00 & 15:00–16:59 EST)    3.0   1939.0        25.43       646.3   85.28     78.42    32.49  10.11         7.41       11.11            4.34       15.81
+Ramp / Wind-Down Off-Peak (07:00–08:59 & 17:00–20:59 EST)    5.0    900.0        11.80       180.0   84.18     77.84    31.73  10.22         5.00        5.00            8.19       21.37
+
+--- TELUS Core Peak Hourly Stats (Core Peak (10:00–14:59 EST / 15:00–19:59 UTC)) ---
+        Tickets Handled (FT)/Score  AFTR/Score_num  Escalation Rate %/Score_num  Overall AHT/Score  Overall Smiley/Score_num  Abandon Rate/Score_num  TTR Avg/Score
+count                         5.00            5.00                         5.00               5.00                      5.00                    5.00           5.00
+mean                        957.00           85.16                        10.85              32.03                     78.58                    5.13          15.93
+median                      956.00           85.34                        10.69              31.99                     78.24                    5.06          17.07
+min                         928.00           84.66                         9.45              31.48                     77.13                    4.64          11.31
+max                         995.00           85.49                        12.18              32.54                     80.52                    5.72          21.96
+std                          24.73            0.39                         1.13               0.38                      1.47                    0.39           4.45
+
+
+
+
+
+
+Python
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+sns.set_theme(style="whitegrid")
+
+df = pd.read_csv('interval_aftr.csv')
+df['Vendor'] = df['Name/Vendor'].ffill()
+
+hourly = df[df['Name/Time Interval'].notna() & (df['Name/Time Interval'] != 'Total')].copy()
+hourly['UTC_Hour'] = hourly['Name/Time Interval'].str.slice(0, 2).astype(int)
+hourly['EST_Hour'] = (hourly['UTC_Hour'] - 5) % 24
+hourly['AFTR_num'] = hourly['AFTR/Score'].astype(str).str.rstrip('%').replace('nan', np.nan).astype(float)
+hourly['Esc_num'] = hourly['Escalation Rate %/Score'].astype(str).str.rstrip('%').replace('nan', np.nan).astype(float)
+
+fig, axes = plt.subplots(3, 1, figsize=(14, 11), sharex=True)
+
+configs = [
+    ('TaskUs', '#A23B72', (11, 18), 'Core Peak: 11:00–18:59 EST (40.0% Vol | 83.60% AFTR)', 82.45),
+    ('Shopify', '#2E86AB', (8, 14), 'Core Peak: 08:00–14:59 EST (40.5% Vol | 84.80% AFTR)', 83.69),
+    ('TELUS', '#F18F01', (10, 14), 'Core Peak: 10:00–14:59 EST (62.8% Vol | 85.15% AFTR)', 85.07)
+]
+
+hours_all = np.arange(24)
+hour_labels = [f"{h:02d}:00" for h in hours_all]
+
+for ax, (vendor, color, (p_start, p_end), peak_label, overall_aftr) in zip(axes, configs):
+    sub = hourly[hourly['Vendor'] == vendor].set_index('EST_Hour').reindex(hours_all)
+    vols = sub['Tickets Handled (FT)/Score'].fillna(0).values
+    aftrs = sub['AFTR_num'].values
+    
+    # Bar colors: highlight core peak hours
+    bar_colors = [color if (p_start <= h <= p_end) else '#CBD5E1' for h in hours_all]
+    
+    bars = ax.bar(hours_all, vols, color=bar_colors, alpha=0.85, width=0.72, label='Hourly Ticket Volume (Peak Highlighted)')
+    ax.axvspan(p_start - 0.45, p_end + 0.45, color=color, alpha=0.08, label=peak_label)
+    ax.set_ylabel('Tickets Handled', fontweight='bold', color='#334155')
+    ax.set_title(f"{vendor} — Hourly Volume & AFTR % (EST / UTC-5) | Overall AFTR: {overall_aftr:.2f}%", fontweight='bold', fontsize=11.5, pad=8)
+    ax.grid(axis='y', linestyle='--', alpha=0.5)
+    ax.grid(axis='x', visible=False)
+    
+    # Twin axis for AFTR %
+    ax2 = ax.twinx()
+    # Mask single-ticket outlier at 20:00 EST for TELUS (1 ticket = 100% AFTR) from distorting axis scale, annotate instead
+    aftrs_plot = aftrs.copy()
+    if vendor == 'TELUS':
+        aftrs_plot[20] = np.nan
+    
+    ax2.plot(hours_all, aftrs_plot, color='#0F172A', marker='o', linewidth=2.2, markersize=5, label='Hourly AFTR %')
+    ax2.axhline(overall_aftr, color='#DC2626', linestyle='--', linewidth=1.2, alpha=0.8, label=f'Vendor Overall AFTR ({overall_aftr:.2f}%)')
+    ax2.set_ylabel('AFTR (%)', fontweight='bold', color='#0F172A')
+    ax2.set_ylim(75, 91)
+    ax2.grid(False)
+    
+    # Combine legends
+    lines1, labels1 = ax.get_legend_handles_labels()
+    lines2, labels2 = ax2.get_legend_handles_labels()
+    ax2.legend(lines1[1:] + lines2, labels1[1:] + labels2, loc='lower right', fontsize=8.5, frameon=True)
+
+axes[-1].set_xticks(hours_all)
+axes[-1].set_xticklabels(hour_labels, rotation=45)
+axes[-1].set_xlabel('Time Interval — Eastern Standard Time (EST / UTC-5)', fontweight='bold')
+
+plt.tight_layout()
+plt.savefig('per_vendor_peak_analysis_est.png', dpi=150)
+plt.close()
+print("Saved per_vendor_peak_analysis_est.png")
+
+
+
+Code output
+Saved per_vendor_peak_analysis_est.png
+
+
+
+
+
+Below is the Per-Vendor Overall vs. Peak-Hour Interval Analysis in EST (UTC − 5) (with UTC equivalents noted for reference), based on all 180,504 first-touch tickets in interval_aftr.csv.
+Cross-Vendor Executive Summary: Overall vs. Core Peak Intervals
+A crucial finding emerges when comparing peak intervals across vendors: every vendor performs better on AFTR during its peak volume block than its 24-hour average—and each vendor peaks on a staggered EST schedule as Shopify hands off afternoon volume to TaskUs:
 Vendor
-Tickets Handled
-Share of Volume
-AFTR %
-Overall Smiley %
-Overall AHT (min)
-Escalation Rate %
-Merchant Sentiment %
+Overall Tickets (Share)
+Overall AFTR %
+Core Peak Window (EST / UTC)
+Peak Single Hour (EST)
+Core Peak Vol (% of Vendor)
+Core Peak AFTR %
+Peak vs. Overall AFTR
 TaskUs
-181,924
-69.2%
-82.55%
-78.53%
-33.28
-12.41%
-68.88%
+124,932 (69.2%)
+82.45%
+11:00–18:59 EST (16:00–23:59 UTC)
+15:00 EST (6,960)
+50,023 (40.04%)
+83.60%
++1.15 pts
 Shopify
-69,927
-26.6%
-83.88%
-76.71%
-31.46
-14.08%
-66.06%
+47,948 (26.6%)
+83.69%
+08:00–14:59 EST (13:00–19:59 UTC)
+08:00 EST (3,211)
+19,403 (40.47%)
+84.80%
++1.11 pts
 TELUS
-10,993
-4.2%
-85.35%
-77.66%
-31.96
-10.08%
-69.48%
-Total
-262,844
-100.0%
-83.01%
-78.05%
-32.76
-12.76%
-68.18%
+7,624 (4.2%)
+85.07%
+10:00–14:59 EST (15:00–19:59 UTC)
+10:00 EST (995)
+4,785 (62.76%)
+85.15%
++0.08 pts
 
-TELUS leads in first-touch resolution (85.35% AFTR), lowest escalation rate (10.08%), and highest merchant sentiment (69.48%), though on a much smaller ticket base.
-TaskUs achieves the highest Overall Smiley (78.53%) and is the only vendor with a populated Overall Quality score (93.16%), but has the longest AHT (33.28 min) and lowest AFTR (82.55%).
-Shopify has the fastest handle time (31.46 min) but the highest escalation rate (14.08%) and lowest Smiley (76.71%) and sentiment (66.06%).
-2. Agent Tenure Cohort Trends
-Across the 40 active Vendor × Tenure cohorts, performance varies noticeably by experience level:
-Metric
-Mean
-Median
-Min
-Max
-Std Dev
-Tickets Handled
-6,571
-3,733
-82
-24,983
-6,666
-Overall AHT (min)
-31.17
-32.24
-19.81
-38.24
-4.52
-Overall Smiley (%)
-77.47%
-77.95%
-68.42%
-85.03%
-3.19%
-AFTR (%)
-83.83%
-83.60%
-80.58%
-88.37%
-1.77%
-Escalation Rate (%)
-12.02%
-11.41%
-5.33%
-26.06%
-3.63%
-
-Early-tenure dip: Both Shopify (1–3 months: ~80.6% AFTR) and TaskUs (0–3 months: ~81.9–82.5% AFTR) show lower resolution rates during ramp-up before stabilizing.
-Senior-agent escalation spike: For both Shopify and TaskUs, escalation rates climb sharply with tenure—peaking at 26.06% (Shopify 24–36m) and 21.28% (Shopify 48m+)—likely reflecting more complex or specialized queues routed to tenured agents.
-TELUS tenure profile: TELUS has no active cohorts beyond 36 months, and its 5–9 month cohorts have very low ticket counts (82–291 tickets), which explains the sharper swings in its AFTR and escalation lines.
-3. Top Level_One Ticket Categories
-Aggregating leaf-level rows across all vendors and tenures reveals where volume, low AFTR, and escalations are concentrated:
-Level_One Category
-Tickets
-Share of Total
+1. TaskUs — Overall vs. Peak-Hour Analysis
+Overall Footprint (24 Active Hours): 124,932 tickets (5,205.5 tickets/hr average) | 82.45% AFTR | 78.64% Smiley | 33.62 min AHT | 12.86% Escalation Rate (7.30% Avoidable / 6.14% Quality Issue) | 5.42% Mean Abandon | 12.43s Mean TTR.
+Primary Peak Window — 11:00–18:59 EST (16:00–23:59 UTC | 8 consecutive hours above 5,205/hr mean):
+Volume: 50,023 tickets (40.04% of TaskUs daily volume; 6,252.9 tickets/hr).
+Top 3 Single Peak Intervals: 15:00 EST (6,960 tickets | 84.22% AFTR — highest volume and highest AFTR of the day), 12:00 EST (6,730 tickets | 83.86% AFTR), and 16:00 EST (6,677 tickets | 83.86% AFTR).
+Secondary Evening Surge — 20:00–22:59 EST (01:00–03:59 UTC): 3 hours above daily mean (16,499 tickets, 13.21% of volume; 5,499.7 tickets/hr). While 20:00–21:59 EST holds ~83.0% AFTR, 22:00 EST drops sharply to 80.13% AFTR (15.66% escalations) as the overnight trough begins.
+TaskUs Interval Segment
+Hours
+Tickets (Share)
+Avg Tix/Hr
 Weighted AFTR %
-Escalation Rate %
-(Blank / Uncategorized)
-90,891
-34.58%
-84.18%
-12.54%
-Finances
-40,308
-15.34%
-83.82%
-11.23%
-Shopify Payments
-37,915
-14.42%
-73.82%
-23.26%
-Online Store Setup
-23,207
-8.83%
+Smiley %
+AHT (min)
+Escalation %
+Mean Abandon %
+Mean TTR (s)
+Overall (All 24 Hours)
+24
+124,932 (100%)
+5,205.5
+82.45%
+78.64%
+33.62
+12.86%
+5.42%
+12.43
+Core Peak (11:00–18:59 EST)
+8
+50,023 (40.04%)
+6,252.9
 83.60%
-8.73%
-Personal Account Settings
-13,007
-4.95%
-85.30%
-12.26%
-Shopify Partner Program
-6,445
-2.45%
-87.66%
-15.08%
-Fulfillment and Delivery
-5,924
-2.25%
-87.39%
-6.75%
-Shop
-5,494
-2.09%
-75.06%
-6.63%
-Checkout
-5,026
-1.91%
-89.47%
-6.01%
-Shopify Shipping
-4,630
-1.76%
-84.25%
-24.75%
+79.04%
+34.65
+11.98%
+5.57%
+12.26
+Evening Surge (20:00–22:59 EST)
+3
+16,499 (13.21%)
+5,499.7
+82.06%
+80.45%
+33.12
+14.06%
+5.57%
+13.23
+Off-Peak / Overnight (Remaining 13h)
+13
+58,410 (46.75%)
+4,493.1
+81.58%
+77.79%
+32.89
+13.27%
+5.29%
+12.35
 
-Primary AFTR drag: Shopify Payments accounts for 14.42% of all volume but posts the lowest AFTR (73.82%) and second-highest escalation rate (23.26%).
-High-escalation niche: Shopify Shipping has the highest escalation rate (24.75%) despite solid AFTR (84.25%).
-Data hygiene gap: Over a third of all tickets (34.58%, or 90,891 tickets) have a blank Level_One category, which limits root-cause visibility.
-Would you like to drill into Shopify Payments performance by vendor and tenure, or break down Avoidable vs. Quality Issue Escalations next?
+TaskUs Hourly Descriptive Stats (Overall n=24 vs. Core Peak n=8):
+Tickets/Hr: Overall Mean = 5,205.50, Median = 5,237.00, Min = 3,650 (08:00 EST), Max = 6,960 (15:00 EST), Std = 957.65 | Core Peak Mean = 6,252.88, Median = 6,214.00, Min = 5,348 (18:00 EST), Max = 6,960 (15:00 EST), Std = 528.63.
+AFTR (%): Overall Mean = 82.26%, Median = 83.02%, Min = 77.47% (01:00 EST), Max = 84.22% (15:00 EST), Std = 1.84% | Core Peak Mean = 83.57%, Median = 83.54%, Min = 82.98% (13:00 EST), Max = 84.22% (15:00 EST), Std = 0.41%.
+Key Takeaway: High volume does not degrade TaskUs AFTR—its busiest 8-hour block is its highest-performing, lowest-variance window (83.60% AFTR, 11.98% escalations, 12.26s TTR), though Avoidable Escalations tick up slightly during peak (8.00% vs. 6.82% off-peak) and Abandon Rate hits 6.85% at 15:00 EST. TaskUs’s drag comes from the 22:00–04:59 EST graveyard window (79.76% AFTR), not peak congestion.
+2. Shopify — Overall vs. Peak-Hour Analysis
+Overall Footprint (24 Active Hours): 47,948 tickets (1,997.8 tickets/hr average) | 83.69% AFTR | 76.67% Smiley | 31.66 min AHT | 11.93% Escalation Rate (5.63% Avoidable / 4.42% Quality Issue) | 5.44% Mean Abandon | 18.32s Mean TTR.
+Primary Peak Window — 08:00–14:59 EST (13:00–19:59 UTC | 7 consecutive hours >2,430 tickets/hr):
+Volume: 19,403 tickets (40.47% of Shopify daily volume; 2,771.9 tickets/hr).
+Top 3 Single Peak Intervals: 08:00 EST (3,211 tickets | 84.13% AFTR), 09:00 EST (2,976 tickets | 84.68% AFTR), and 13:00 EST (2,797 tickets | 84.73% AFTR).
+Early-Morning Ramp (03:00–07:59 EST / 08:00–12:59 UTC): Shopify also runs above its daily average for 5 hours leading into morning business hours (11,323 tickets, 23.62% of volume; 2,264.6 tickets/hr at 83.09% AFTR), before scaling down sharply at 15:00 EST (dropping from 2,434 tickets at 14:00 EST to 1,444 tickets at 15:00 EST—the exact hour TaskUs hits its 6,960-ticket peak).
+Shopify Interval Segment
+Hours
+Tickets (Share)
+Avg Tix/Hr
+Weighted AFTR %
+Smiley %
+AHT (min)
+Escalation %
+Mean Abandon %
+Mean TTR (s)
+Overall (All 24 Hours)
+24
+47,948 (100%)
+1,997.8
+83.69%
+76.67%
+31.66
+11.93%
+5.44%
+18.32
+Core Peak (08:00–14:59 EST)
+7
+19,403 (40.47%)
+2,771.9
+84.80%
+76.14%
+32.14
+12.10%
+5.18%
+18.15
+Early Ramp (03:00–07:59 EST)
+5
+11,323 (23.62%)
+2,264.6
+83.09%
+76.50%
+30.39
+11.43%
+5.90%
+19.17
+Off-Peak (15:00–02:59 EST)
+12
+17,222 (35.92%)
+1,435.2
+82.82%
+77.36%
+32.02
+12.06%
+5.40%
+18.07
+
+Shopify Hourly Descriptive Stats (Overall n=24 vs. Core Peak n=7):
+Tickets/Hr: Overall Mean = 1,997.83, Median = 1,917.50, Min = 1,222 (16:00 & 21:00 EST), Max = 3,211 (08:00 EST), Std = 636.87 | Core Peak Mean = 2,771.86, Median = 2,782.00, Min = 2,434 (14:00 EST), Max = 3,211 (08:00 EST), Std = 267.88.
+AFTR (%): Overall Mean = 83.62%, Median = 84.36%, Min = 78.31% (00:00 EST), Max = 86.48% (16:00 EST), Std = 2.19% | Core Peak Mean = 84.84%, Median = 84.69%, Min = 84.13% (08:00 EST), Max = 85.73% (14:00 EST), Std = 0.53%.
+Key Takeaway: Internal Shopify front-loads North American morning/midday hours (08:00–14:59 EST), delivering 84.80% AFTR (+1.20 pts ahead of TaskUs’s peak AFTR) and fast handle time (32.14 min), but posts the lowest CSAT during its peak (76.14% Smiley). At 15:00 EST, Shopify sheds ~40% of its hourly capacity, shifting late-afternoon load onto TaskUs.
+3. TELUS — Overall vs. Peak-Hour Analysis
+Overall Footprint (13 Active Hours; Core Shift 07:00–18:59 EST): 7,624 tickets (586.5 tickets/hr across active hours; completely offline 21:00–06:59 EST apart from 1 ticket at 20:00 EST) | 85.07% AFTR | 77.95% Smiley (top-row score; 78.43% across active hourly responses) | 32.13 min AHT | 10.57% Escalation Rate (9.79% Avoidable / 6.53% Quality Issue) | 4.88% Overall Abandon (5.95% unweighted hourly mean due to 18:00 EST wind-down) | 15.75s Overall TTR Avg.
+Primary Peak Plateau — 10:00–14:59 EST (15:00–19:59 UTC | 5 consecutive hours >925 tickets/hr):
+Volume: 4,785 tickets (62.76% of TELUS’s entire daily volume packed into just 5 hours; 957.0 tickets/hr).
+Top 3 Single Peak Intervals: 10:00 EST (995 tickets | 84.66% AFTR), 12:00 EST (961 tickets | 84.84% AFTR), and 13:00 EST (956 tickets | 85.34% AFTR).
+Shoulder Above-Average Hours (09:00 EST & 15:00–16:59 EST): 3 additional hours above TELUS’s 586.5/hr active mean (1,939 tickets, 25.43% of volume; 646.3 tickets/hr at 85.28% AFTR). Combined, 09:00–16:59 EST accounts for 88.19% (6,724 tickets) of TELUS’s workload.
+TELUS Interval Segment
+Active Hours
+Tickets (Share)
+Avg Tix/Hr
+Weighted AFTR %
+Smiley %
+AHT (min)
+Escalation %
+Mean Abandon %
+Mean TTR (s)
+Overall (All 13 Active Hours)
+13
+7,624 (100%)
+586.5
+85.07%
+78.43%
+32.13
+10.57%
+5.95%
+18.00
+Core Peak (10:00–14:59 EST)
+5
+4,785 (62.76%)
+957.0
+85.15%
+78.56%
+32.05
+10.83%
+5.13%
+15.93
+Shoulder (09:00, 15:00–16:59 EST)
+3
+1,939 (25.43%)
+646.3
+85.28%
+78.42%
+32.49
+10.11%
+4.34%
+15.81
+Ramp / Wind-Down (07–08, 17–18, 20 EST)
+5
+900 (11.80%)
+180.0
+84.18%
+77.84%
+31.73
+10.22%
+8.19%*
+21.37*
+
+*Note: TELUS’s wind-down hour at 18:00 EST (28 tickets) sees TTR spike to 61.03s, Abandon Rate hit 18.18%, and Escalation Rate hit 25.00% as shifts close.
+TELUS Hourly Descriptive Stats (Overall Active n=13 vs. Core Peak n=5):
+Tickets/Hr: Overall Mean = 586.46, Median = 667.00, Min = 1 (20:00 EST), Max = 995 (10:00 EST), Std = 370.93 | Core Peak Mean = 957.00, Median = 956.00, Min = 928 (14:00 EST), Max = 995 (10:00 EST), Std = 24.73 (tightest volume plateau in the network).
+AFTR (%): Overall Mean = 86.53%, Median = 85.42%, Min = 81.69% (08:00 EST), Max = 100.00% (20:00 EST, 1 ticket), Std = 4.41% | Core Peak Mean = 85.16%, Median = 85.34%, Min = 84.66% (10:00 EST), Max = 85.49% (14:00 EST), Std = 0.39%.
+Key Takeaway: TELUS runs a tightly capped daytime block (10:00–14:59 EST sits almost flat at ~930–995 tickets/hr) with network-best AFTR (85.15%) and low overall escalations (10.83%), though when TELUS agents do escalate during peak, Avoidable Escalation % is high (11.58%), and shift-end wind-down (18:00 EST) shows sharp queue friction.
+Would you like me to combine all three views—Taxonomy (Shopify Payments mix), Tenure (1–24m plateau), and EST Interval (22:00–04:59 EST graveyard trough vs. 11:00–18:59 EST peak)—into a final 1-slide or 3-slide executive deck outline (or downloadable .xlsx / .pptx-ready summary)?
 
 
-### 1. Why TaskUs Trails TELUS & Shopify on AFTR
-
-Overall, TaskUs (**82.55%**) is **2.8 pts** behind TELUS (**85.35%**) and **1.3 pts** behind Shopify (**83.88%**). The **3–5+ pt gap** shows up most sharply within specific tenure bands (such as 0–3m and 6–8m). Three main factors explain this lag:
-
-* **Prolonged Mid-Tenure Flatline:** Unlike Shopify (which rebounds sharply after month 3 to 83.8%–85.5%) and TELUS (which starts strong at 85.8% and peaks at 88.4%), TaskUs stays stuck between **81.8% and 83.0%** from **0–1m all the way through 12–24m**. TaskUs agents do not break past 84% AFTR until the 48m+ cohort, meaning the bulk of its active workforce operates below peer benchmarks.
-
-
-* **High Effort & CSAT, Lower First-Touch Resolution:** TaskUs posts the **highest Overall Smiley (78.53%)** and the **longest AHT (33.28 min)**, yet the lowest AFTR. This points to a resolution-vs.-hospitality gap: agents are spending more time per ticket and keeping merchants happy in the moment, but leaving root causes unresolved—triggering repeat contacts.
-
-
-* **Scale & Queue Complexity:** TaskUs absorbs **69.2% of total volume** (181.9k tickets vs. TELUS’s 11.0k). At that scale, performance is heavily exposed to systemic AFTR drags like **Shopify Payments (73.82% AFTR)** and **Shop (75.06% AFTR)**, where a slight difference in ticket mix or coaching consistency compounds quickly.
-
-
-
----
-
-### 2. One-Slide Executive Presentation Blueprint
-
-Use a **2-column executive layout** with a clear action title, a top KPI strip, one visual on the left, and drivers + actions on the right.
-
----
-
-**Slide Title (Action Title):**
-
-> **TaskUs Trails Peers on AFTR by 1.3–2.8 pts Overall (Up to 5 pts in Core Tenure) Due to Mid-Tenure Stagnation**
-
-**Top KPI Banner (3 Callout Boxes):**
-
-| TaskUs (69% Vol.) | Shopify (27% Vol.) | TELUS (4% Vol.) |
-| --- | --- | --- |
-| **82.55% AFTR** | **83.88% AFTR** (+1.3 pts) | **85.35% AFTR** (+2.8 pts) |
-| 33.3m AHT | 78.5% Smiley | 31.5m AHT | 76.7% Smiley | 32.0m AHT | 77.7% Smiley |
-
-**Left Column (Visual — 55% width):**
-
-* **Chart:** Embed the **AFTR % by Agent Tenure Cohort** line chart (`tenure_trends.png` — left panel).
-
-
-* **Visual Annotation:** Add a shaded box over the **1m–24m** tenure range on the TaskUs line labeled: *"Stagnant Zone: 81.8%–83.0% AFTR (Core Workforce)"*.
-
-**Right Column (Insights & Actions — 45% width):**
-
-* **Why the Gap Exists**
-* **No Post-Ramp Lift:** TaskUs fails to match Shopify’s month-3 rebound or TELUS’s early-tenure proficiency.
-
-
-* **Resolution vs. Handle Time:** Highest AHT (33.3m) and Smiley (78.5%) show agents are thorough and polite, but miss first-touch closure.
-
-
-* **High-Drag Categories:** Volume exposure to **Shopify Payments (73.8% AFTR)** amplifies the gap.
-
-
-* **Immediate Next Steps**
-1. **Target 3–12m Coaching:** Audit repeat-contact tickets in TaskUs’s 3–12m cohorts to close the mid-tenure plateau.
-2. **Shift QA Focus:** Balance soft-skill scoring with root-cause resolution checks on high-AHT tickets.
-3. **Verify Queue Mix:** Confirm TaskUs’s share of **Shopify Payments** tickets vs. TELUS/Shopify to isolate mix vs. execution.
-
-
-
-**Bottom Takeaway Bar:**
-
-> **Bottom Line:** Closing TaskUs’s 3–12m tenure plateau by just +2 pts would lift overall network AFTR by ~1.4 pts given TaskUs’s 69% volume share.
