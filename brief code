@@ -1,1 +1,369 @@
-**
+DOCS FILE
+
+1. Vendor Performance Overview
+Across all 262,844 tickets handled in AFTR_VENDOR.csv, TaskUs carries the majority of volume (69.2%), followed by Shopify (26.6%) and TELUS (4.2%).
+Vendor
+Tickets Handled
+Share of Volume
+AFTR %
+Overall Smiley %
+Overall AHT (min)
+Escalation Rate %
+Merchant Sentiment %
+TaskUs
+181,924
+69.2%
+82.55%
+78.53%
+33.28
+12.41%
+68.88%
+Shopify
+69,927
+26.6%
+83.88%
+76.71%
+31.46
+14.08%
+66.06%
+TELUS
+10,993
+4.2%
+85.35%
+77.66%
+31.96
+10.08%
+69.48%
+Total
+262,844
+100.0%
+83.01%
+78.05%
+32.76
+12.76%
+68.18%
+
+TELUS leads in first-touch resolution (85.35% AFTR), lowest escalation rate (10.08%), and highest merchant sentiment (69.48%), though on a much smaller ticket base.
+TaskUs achieves the highest Overall Smiley (78.53%) and is the only vendor with a populated Overall Quality score (93.16%), but has the longest AHT (33.28 min) and lowest AFTR (82.55%).
+Shopify has the fastest handle time (31.46 min) but the highest escalation rate (14.08%) and lowest Smiley (76.71%) and sentiment (66.06%).
+2. Agent Tenure Cohort Trends
+Across the 40 active Vendor × Tenure cohorts, performance varies noticeably by experience level:
+Metric
+Mean
+Median
+Min
+Max
+Std Dev
+Tickets Handled
+6,571
+3,733
+82
+24,983
+6,666
+Overall AHT (min)
+31.17
+32.24
+19.81
+38.24
+4.52
+Overall Smiley (%)
+77.47%
+77.95%
+68.42%
+85.03%
+3.19%
+AFTR (%)
+83.83%
+83.60%
+80.58%
+88.37%
+1.77%
+Escalation Rate (%)
+12.02%
+11.41%
+5.33%
+26.06%
+3.63%
+
+Early-tenure dip: Both Shopify (1–3 months: ~80.6% AFTR) and TaskUs (0–3 months: ~81.9–82.5% AFTR) show lower resolution rates during ramp-up before stabilizing.
+Senior-agent escalation spike: For both Shopify and TaskUs, escalation rates climb sharply with tenure—peaking at 26.06% (Shopify 24–36m) and 21.28% (Shopify 48m+)—likely reflecting more complex or specialized queues routed to tenured agents.
+TELUS tenure profile: TELUS has no active cohorts beyond 36 months, and its 5–9 month cohorts have very low ticket counts (82–291 tickets), which explains the sharper swings in its AFTR and escalation lines.
+3. Top Level_One Ticket Categories
+Aggregating leaf-level rows across all vendors and tenures reveals where volume, low AFTR, and escalations are concentrated:
+Level_One Category
+Tickets
+Share of Total
+Weighted AFTR %
+Escalation Rate %
+(Blank / Uncategorized)
+90,891
+34.58%
+84.18%
+12.54%
+Finances
+40,308
+15.34%
+83.82%
+11.23%
+Shopify Payments
+37,915
+14.42%
+73.82%
+23.26%
+Online Store Setup
+23,207
+8.83%
+83.60%
+8.73%
+Personal Account Settings
+13,007
+4.95%
+85.30%
+12.26%
+Shopify Partner Program
+6,445
+2.45%
+87.66%
+15.08%
+Fulfillment and Delivery
+5,924
+2.25%
+87.39%
+6.75%
+Shop
+5,494
+2.09%
+75.06%
+6.63%
+Checkout
+5,026
+1.91%
+89.47%
+6.01%
+Shopify Shipping
+4,630
+1.76%
+84.25%
+24.75%
+
+Primary AFTR drag: Shopify Payments accounts for 14.42% of all volume but posts the lowest AFTR (73.82%) and second-highest escalation rate (23.26%).
+High-escalation niche: Shopify Shipping has the highest escalation rate (24.75%) despite solid AFTR (84.25%).
+Data hygiene gap: Over a third of all tickets (34.58%, or 90,891 tickets) have a blank Level_One category, which limits root-cause visibility.
+Would you like to drill into Shopify Payments performance by vendor and tenure, or break down Avoidable vs. Quality Issue Escalations next?
+
+
+FROM GEMINI
+1. Vendor Performance Overview
+Across all 262,844 tickets handled in AFTR_VENDOR.csv, TaskUs carries the majority of volume (69.2%), followed by Shopify (26.6%) and TELUS (4.2%).
+Vendor
+Tickets Handled
+Share of Volume
+AFTR %
+Overall Smiley %
+Overall AHT (min)
+Escalation Rate %
+Merchant Sentiment %
+TaskUs
+181,924
+69.2%
+82.55%
+78.53%
+33.28
+12.41%
+68.88%
+Shopify
+69,927
+26.6%
+83.88%
+76.71%
+31.46
+14.08%
+66.06%
+TELUS
+10,993
+4.2%
+85.35%
+77.66%
+31.96
+10.08%
+69.48%
+Total
+262,844
+100.0%
+83.01%
+78.05%
+32.76
+12.76%
+68.18%
+
+TELUS leads in first-touch resolution (85.35% AFTR), lowest escalation rate (10.08%), and highest merchant sentiment (69.48%), though on a much smaller ticket base.
+TaskUs achieves the highest Overall Smiley (78.53%) and is the only vendor with a populated Overall Quality score (93.16%), but has the longest AHT (33.28 min) and lowest AFTR (82.55%).
+Shopify has the fastest handle time (31.46 min) but the highest escalation rate (14.08%) and lowest Smiley (76.71%) and sentiment (66.06%).
+2. Agent Tenure Cohort Trends
+Across the 40 active Vendor × Tenure cohorts, performance varies noticeably by experience level:
+Metric
+Mean
+Median
+Min
+Max
+Std Dev
+Tickets Handled
+6,571
+3,733
+82
+24,983
+6,666
+Overall AHT (min)
+31.17
+32.24
+19.81
+38.24
+4.52
+Overall Smiley (%)
+77.47%
+77.95%
+68.42%
+85.03%
+3.19%
+AFTR (%)
+83.83%
+83.60%
+80.58%
+88.37%
+1.77%
+Escalation Rate (%)
+12.02%
+11.41%
+5.33%
+26.06%
+3.63%
+
+Early-tenure dip: Both Shopify (1–3 months: ~80.6% AFTR) and TaskUs (0–3 months: ~81.9–82.5% AFTR) show lower resolution rates during ramp-up before stabilizing.
+Senior-agent escalation spike: For both Shopify and TaskUs, escalation rates climb sharply with tenure—peaking at 26.06% (Shopify 24–36m) and 21.28% (Shopify 48m+)—likely reflecting more complex or specialized queues routed to tenured agents.
+TELUS tenure profile: TELUS has no active cohorts beyond 36 months, and its 5–9 month cohorts have very low ticket counts (82–291 tickets), which explains the sharper swings in its AFTR and escalation lines.
+3. Top Level_One Ticket Categories
+Aggregating leaf-level rows across all vendors and tenures reveals where volume, low AFTR, and escalations are concentrated:
+Level_One Category
+Tickets
+Share of Total
+Weighted AFTR %
+Escalation Rate %
+(Blank / Uncategorized)
+90,891
+34.58%
+84.18%
+12.54%
+Finances
+40,308
+15.34%
+83.82%
+11.23%
+Shopify Payments
+37,915
+14.42%
+73.82%
+23.26%
+Online Store Setup
+23,207
+8.83%
+83.60%
+8.73%
+Personal Account Settings
+13,007
+4.95%
+85.30%
+12.26%
+Shopify Partner Program
+6,445
+2.45%
+87.66%
+15.08%
+Fulfillment and Delivery
+5,924
+2.25%
+87.39%
+6.75%
+Shop
+5,494
+2.09%
+75.06%
+6.63%
+Checkout
+5,026
+1.91%
+89.47%
+6.01%
+Shopify Shipping
+4,630
+1.76%
+84.25%
+24.75%
+
+Primary AFTR drag: Shopify Payments accounts for 14.42% of all volume but posts the lowest AFTR (73.82%) and second-highest escalation rate (23.26%).
+High-escalation niche: Shopify Shipping has the highest escalation rate (24.75%) despite solid AFTR (84.25%).
+Data hygiene gap: Over a third of all tickets (34.58%, or 90,891 tickets) have a blank Level_One category, which limits root-cause visibility.
+Would you like to drill into Shopify Payments performance by vendor and tenure, or break down Avoidable vs. Quality Issue Escalations next?
+
+
+### 1. Why TaskUs Trails TELUS & Shopify on AFTR
+
+Overall, TaskUs (**82.55%**) is **2.8 pts** behind TELUS (**85.35%**) and **1.3 pts** behind Shopify (**83.88%**). The **3–5+ pt gap** shows up most sharply within specific tenure bands (such as 0–3m and 6–8m). Three main factors explain this lag:
+
+* **Prolonged Mid-Tenure Flatline:** Unlike Shopify (which rebounds sharply after month 3 to 83.8%–85.5%) and TELUS (which starts strong at 85.8% and peaks at 88.4%), TaskUs stays stuck between **81.8% and 83.0%** from **0–1m all the way through 12–24m**. TaskUs agents do not break past 84% AFTR until the 48m+ cohort, meaning the bulk of its active workforce operates below peer benchmarks.
+
+
+* **High Effort & CSAT, Lower First-Touch Resolution:** TaskUs posts the **highest Overall Smiley (78.53%)** and the **longest AHT (33.28 min)**, yet the lowest AFTR. This points to a resolution-vs.-hospitality gap: agents are spending more time per ticket and keeping merchants happy in the moment, but leaving root causes unresolved—triggering repeat contacts.
+
+
+* **Scale & Queue Complexity:** TaskUs absorbs **69.2% of total volume** (181.9k tickets vs. TELUS’s 11.0k). At that scale, performance is heavily exposed to systemic AFTR drags like **Shopify Payments (73.82% AFTR)** and **Shop (75.06% AFTR)**, where a slight difference in ticket mix or coaching consistency compounds quickly.
+
+
+
+---
+
+### 2. One-Slide Executive Presentation Blueprint
+
+Use a **2-column executive layout** with a clear action title, a top KPI strip, one visual on the left, and drivers + actions on the right.
+
+---
+
+**Slide Title (Action Title):**
+
+> **TaskUs Trails Peers on AFTR by 1.3–2.8 pts Overall (Up to 5 pts in Core Tenure) Due to Mid-Tenure Stagnation**
+
+**Top KPI Banner (3 Callout Boxes):**
+
+| TaskUs (69% Vol.) | Shopify (27% Vol.) | TELUS (4% Vol.) |
+| --- | --- | --- |
+| **82.55% AFTR** | **83.88% AFTR** (+1.3 pts) | **85.35% AFTR** (+2.8 pts) |
+| 33.3m AHT | 78.5% Smiley | 31.5m AHT | 76.7% Smiley | 32.0m AHT | 77.7% Smiley |
+
+**Left Column (Visual — 55% width):**
+
+* **Chart:** Embed the **AFTR % by Agent Tenure Cohort** line chart (`tenure_trends.png` — left panel).
+
+
+* **Visual Annotation:** Add a shaded box over the **1m–24m** tenure range on the TaskUs line labeled: *"Stagnant Zone: 81.8%–83.0% AFTR (Core Workforce)"*.
+
+**Right Column (Insights & Actions — 45% width):**
+
+* **Why the Gap Exists**
+* **No Post-Ramp Lift:** TaskUs fails to match Shopify’s month-3 rebound or TELUS’s early-tenure proficiency.
+
+
+* **Resolution vs. Handle Time:** Highest AHT (33.3m) and Smiley (78.5%) show agents are thorough and polite, but miss first-touch closure.
+
+
+* **High-Drag Categories:** Volume exposure to **Shopify Payments (73.8% AFTR)** amplifies the gap.
+
+
+* **Immediate Next Steps**
+1. **Target 3–12m Coaching:** Audit repeat-contact tickets in TaskUs’s 3–12m cohorts to close the mid-tenure plateau.
+2. **Shift QA Focus:** Balance soft-skill scoring with root-cause resolution checks on high-AHT tickets.
+3. **Verify Queue Mix:** Confirm TaskUs’s share of **Shopify Payments** tickets vs. TELUS/Shopify to isolate mix vs. execution.
+
+
+
+**Bottom Takeaway Bar:**
+
+> **Bottom Line:** Closing TaskUs’s 3–12m tenure plateau by just +2 pts would lift overall network AFTR by ~1.4 pts given TaskUs’s 69% volume share.
